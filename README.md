@@ -23,7 +23,7 @@ Add it to `opencode.json(c)` with options:
 {
   "plugins": [
     {
-      "package": "github:thedtvn/discord-notify",
+      "package": "github:dtvnpoc/discord-notify",
       "options": {
         "webhook_url": "https://discord.com/api/webhooks/<id>/<token>",
         "content": "optional text, e.g. <@your_user_id> to get pinged",
